@@ -15,7 +15,7 @@ This project is a responsive YouTube-inspired web interface built using HTML and
 - Google Fonts (Roboto)
 
 ## 📂 Project Structure
-- `youtube.html` – Main layout and structure of the page :contentReference[oaicite:0]{index=0}  
+- `youtube.html` – Main layout and structure of the page.
 - `styles/` – Organized CSS files for different sections (header, sidebar, video grid)  
 - `icons/` & `thumbnails/` – Assets used for UI and video previews  
 
